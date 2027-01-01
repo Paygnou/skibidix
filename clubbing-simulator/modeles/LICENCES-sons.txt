@@ -1,0 +1,3 @@
+Bruitages (sons.bin, sons.json) : enregistrements de Joseph Sardin, https://bigsoundbank.com
+Licence CC0 (domaine public), vérifiée le 1er janvier 2027 : usage libre, même commercial, sans mention obligatoire.
+Numéros des enregistrements, découpes et mélanges : outils/sons.mjs.
